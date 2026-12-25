@@ -1,0 +1,19 @@
+{
+  "name": "techzip-starter-web",
+  "version": "1.0.0",
+  "description": "Base limpa em TypeScript e React com validação Zod e testes Vitest.",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
